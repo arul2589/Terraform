@@ -1,0 +1,17 @@
+variable "region" {
+  default = "us-east-1"
+
+}
+
+variable "zone" {
+  default = "us-east-1a"
+
+}
+
+variable "amiID" {
+  default = {
+    us-east-1 = "ami-0b6c6ebed2801a5cb"
+    us-east-2 = "ami-06e3c045d79fd65d9"
+  }
+
+}
